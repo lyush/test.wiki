@@ -1,3 +1,2 @@
-[ithome](https://www.ithome.com/)
-
-[zztt](zztt)
+* [ithome](https://www.ithome.com/)
+* [zztt](zztt)
