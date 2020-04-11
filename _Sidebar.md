@@ -1,2 +1,2 @@
 [ithome](https://www.ithome.com/)
-[zztt] (zztt)
+[zztt](zztt)
