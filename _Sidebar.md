@@ -1,1 +1,1 @@
-[ithome](www.ithome.com)
+[ithome](https://www.ithome.com/)
